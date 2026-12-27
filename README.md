@@ -1,6 +1,6 @@
 # Pedro Bianco
 
-**Desenvolvedor Java Pleno | Sistemas de PDV e gestão de varejo**
+**Desenvolvedor Java Pleno**
 
 Trabalho com sistemas de ponto de venda: aplicações Java desktop, bancos de dados e automações internas. Nos projetos pessoais, desenvolvo APIs com Spring Boot e aplicações web completas, da especificação à entrega.
 
